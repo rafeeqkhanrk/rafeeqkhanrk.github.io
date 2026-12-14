@@ -158,8 +158,6 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
 .lab-item::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: linear-gradient(180deg, var(--accent), transparent); opacity: 0; transition: opacity .25s; }
 .lab-item:hover { border-color: rgba(var(--accent-rgb), .55); box-shadow: 0 24px 50px -24px rgba(var(--accent-rgb), .35); transform: translateY(-3px); }
 .lab-item:hover::after { opacity: 1; }
-.lab-num { position: relative; z-index: 1; display: inline-block; font-size: .8rem; font-weight: 600; color: var(--accent); margin-bottom: 1rem; letter-spacing: .06em; }
-.lab-num::after { content: ''; display: block; width: 34px; height: 2px; background: linear-gradient(90deg, var(--accent), transparent); margin-top: .45rem; }
 .lab-body { position: relative; z-index: 1; }
 .lab-body b { display: block; font-size: 1.12rem; font-weight: 600; letter-spacing: -.015em; color: var(--text); margin-bottom: .7rem; line-height: 1.35; }
 .lab-body span { font-size: .88rem; color: var(--muted); line-height: 1.65; }
@@ -500,21 +498,314 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
     <div class="labs-all">
       <div class="labs-all-head">All 15 Labs — On-Prem &gt; Hybrid &gt; Azure</div>
       <div class="labs-grid">
-        <div class="lab-item"><div class="lab-num">01</div><div class="lab-body"><b>OS Installation &amp; Virtualization</b><span>Clean installs of Windows 11 &amp; Windows Server 2025 from ISO, BIOS/boot settings, Desktop Experience vs Core, Hyper-V role, virtual switches, VM creation, checkpoints.</span></div></div>
-        <div class="lab-item"><div class="lab-num">02</div><div class="lab-body"><b>Active Directory Domain Services</b><span>Forest / domain promotion, OUs, users, groups, GPO deployment (password policy, drive maps), DNS zones, forwarders, Sites &amp; Services replication.</span></div></div>
-        <div class="lab-item"><div class="lab-num">03</div><div class="lab-body"><b>File Server (HYD-FILE-V-01)</b><span>Domain join, FSRM, shared folders, Share vs NTFS permission model, GPO-mapped S: / P: drives for users.</span></div></div>
-        <div class="lab-item"><div class="lab-num">04</div><div class="lab-body"><b>Web Server — IIS (HYD-WEBS-V-01)</b><span>Site &amp; bindings, DNS A records, NAT + public DNS publishing, ZeroSSL certificate, HTTP to HTTPS redirect.</span></div></div>
-        <div class="lab-item"><div class="lab-num">05</div><div class="lab-body"><b>Exchange Server 2025 SE (HYD-MAIL-V-01)</b><span>Prerequisites, mailbox role install &amp; health check, mailboxes via EAC, MX / SPF / Autodiscover, SSL-secured OWA &amp; SMTP.</span></div></div>
-        <div class="lab-item"><div class="lab-num">06</div><div class="lab-body"><b>Two-Node Hyper-V Failover Cluster</b><span>iSCSI target &amp; LUNs, node domain join, Cluster Validation Wizard, file-share quorum witness, CSV, Live / Quick migration.</span></div></div>
-        <div class="lab-item"><div class="lab-num">07</div><div class="lab-body"><b>S2S VPN — On-Prem to Azure (HYD-VPNR-V-01)</b><span>RRAS role, VNet, VNet peering, Virtual Network Gateway, Local Gateway, shared-key S2S connection, cross-cloud validation.</span></div></div>
-        <div class="lab-item"><div class="lab-num">08</div><div class="lab-body"><b>Entra Connect Hybrid Identity</b><span>Express / Custom install, OU &amp; attribute filtering, Password Hash / Pass-through sync, Entra Connect Health monitoring.</span></div></div>
-        <div class="lab-item"><div class="lab-num">09</div><div class="lab-body"><b>Management Groups &amp; Landing Zones</b><span>Tenant root group, workload vs platform landing zones, policy + RBAC assigned at MG scope for clean billing and compliance.</span></div></div>
-        <div class="lab-item"><div class="lab-num">10</div><div class="lab-body"><b>High-Availability Web Tier</b><span>2x IIS Azure VMs, Standard Public Load Balancer, backend pool, HTTP/HTTPS rules, health probes, simulated VM-failure failover test.</span></div></div>
-        <div class="lab-item"><div class="lab-num">11</div><div class="lab-body"><b>Azure Web App (PaaS)</b><span>App Service plan, Private Endpoint in PrivateEndpoint subnet, Private DNS validation, public access disabled, VNet outbound integration, TLS hostname.</span></div></div>
-        <div class="lab-item"><div class="lab-num">12</div><div class="lab-body"><b>Azure VM Backup &amp; Restore</b><span>Recovery Services Vault, storage redundancy, daily / weekly retention, on-demand backup, alerts, restore as new VM with IIS + login validation.</span></div></div>
-        <div class="lab-item"><div class="lab-num">13</div><div class="lab-body"><b>Azure Virtual Desktop (AVD)</b><span>AVD VNet + DNS to AD, host pool, Windows 11 Enterprise multi-session + M365 Apps image, workspace, app group, RBAC, multi-user session test.</span></div></div>
-        <div class="lab-item"><div class="lab-num">14</div><div class="lab-body"><b>Azure File Server Failover Cluster</b><span>2 nodes (AZU-FSCL-V-01/02), Azure Shared Disk, cluster validation, Cloud Witness, Internal Load Balancer probe, clustered SMB share + failover test.</span></div></div>
-        <div class="lab-item"><div class="lab-num">15</div><div class="lab-body"><b>Monitoring &amp; Next Steps</b><span>WSUS / Azure Update Manager, FSLogix profiles &amp; scaling plans, Entra Connect sync-rule troubleshooting, Azure SQL basics (in progress).</span></div></div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="22" y="22" width="84" height="54" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <path d="M22 34 H106" stroke="rgba(214,184,64,.4)"/>
+            <circle cx="30" cy="28" r="1.5" fill="#3ddc84" stroke="none"/>
+            <circle cx="37" cy="28" r="1.5" fill="#d6b840" stroke="none"/>
+            <text x="64" y="54" text-anchor="middle" font-size="6" fill="#f0e2a0" font-family="monospace" stroke="none">Windows Setup</text>
+            <text x="64" y="68" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">ISO &#183; Core vs DE</text>
+            <rect x="22" y="90" width="44" height="22" rx="3" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.5)"/>
+            <text x="44" y="104" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">Hyper-V</text>
+            <path d="M66 101 H92" stroke="rgba(214,184,64,.45)"/>
+            <rect x="92" y="90" width="36" height="22" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <text x="110" y="104" text-anchor="middle" font-size="5.5" fill="#8a8aa8" font-family="monospace" stroke="none">VM 01</text>
+            <rect x="136" y="90" width="36" height="22" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <text x="154" y="104" text-anchor="middle" font-size="5.5" fill="#8a8aa8" font-family="monospace" stroke="none">VM 02</text>
+            <circle class="led" cx="150" cy="40" r="2" fill="#3ddc84" stroke="none"/>
+            <circle class="led d1" cx="160" cy="40" r="2" fill="#d6b840" stroke="none"/>
+            <rect x="136" y="50" width="44" height="24" rx="3" fill="rgba(214,184,64,.08)" stroke="rgba(214,184,64,.45)"/>
+            <text x="158" y="65" text-anchor="middle" font-size="5" fill="#f0e2a0" font-family="monospace" stroke="none">Checkpoints</text>
+          </svg>
+            <div class="project-num">01</div>
+          </div>
+          <div class="lab-body"><b>OS Installation &amp; Virtualization</b><span>Clean installs of Windows 11 &amp; Windows Server 2025 from ISO, BIOS/boot settings, Desktop Experience vs Core, Hyper-V role, virtual switches, VM creation, checkpoints.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="76" y="16" width="48" height="18" rx="3" fill="rgba(214,184,64,.12)" stroke="rgba(214,184,64,.6)"/>
+            <text x="100" y="28" text-anchor="middle" font-size="6" fill="#f0e2a0" font-family="monospace" stroke="none">AD DS</text>
+            <path d="M100 34 V50 M40 50 H160 M40 50 V62 M100 50 V62 M160 50 V62" stroke="rgba(214,184,64,.4)" fill="none"/>
+            <rect x="22" y="62" width="36" height="16" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <text x="40" y="73" text-anchor="middle" font-size="5" fill="#8a8aa8" stroke="none">Users</text>
+            <rect x="82" y="62" width="36" height="16" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <text x="100" y="73" text-anchor="middle" font-size="5" fill="#8a8aa8" stroke="none">OUs</text>
+            <rect x="142" y="62" width="36" height="16" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <text x="160" y="73" text-anchor="middle" font-size="5" fill="#8a8aa8" stroke="none">GPO</text>
+            <path d="M40 78 V92 M100 78 V92 M160 78 V92 M40 92 H160" stroke="rgba(214,184,64,.3)" fill="none"/>
+            <rect x="62" y="92" width="76" height="16" rx="3" fill="rgba(214,184,64,.08)" stroke="rgba(214,184,64,.45)"/>
+            <text x="100" y="103" text-anchor="middle" font-size="5" fill="#f0e2a0" font-family="monospace" stroke="none">DNS &#183; Forwarders</text>
+            <circle class="pulse" cx="100" cy="25" r="4" fill="#f0e2a0" stroke="none"/>
+          </svg>
+            <div class="project-num">02</div>
+          </div>
+          <div class="lab-body"><b>Active Directory Domain Services</b><span>Forest / domain promotion, OUs, users, groups, GPO deployment (password policy, drive maps), DNS zones, forwarders, Sites &amp; Services replication.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <path d="M28 34 h18 l6 8 h32 a4 4 0 0 1 4 4 v32 a4 4 0 0 1 -4 4 H28 a4 4 0 0 1 -4 -4 V38 a4 4 0 0 1 4 -4 z" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <text x="54" y="64" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">SHARE</text>
+            <path d="M94 60 H120" stroke="rgba(214,184,64,.5)"/>
+            <path d="M114 55 L122 60 L114 65" fill="none" stroke="rgba(214,184,64,.5)"/>
+            <rect x="126" y="28" width="52" height="24" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <text x="152" y="43" text-anchor="middle" font-size="5.5" fill="#8a8aa8" font-family="monospace" stroke="none">NTFS ACL</text>
+            <rect x="126" y="68" width="52" height="24" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <text x="152" y="83" text-anchor="middle" font-size="5.5" fill="#8a8aa8" font-family="monospace" stroke="none">FSRM</text>
+            <rect x="24" y="98" width="70" height="18" rx="9" fill="rgba(61,220,132,.1)" stroke="rgba(61,220,132,.5)"/>
+            <text x="59" y="110" text-anchor="middle" font-size="5.5" fill="#3ddc84" font-family="monospace" stroke="none">GPO &#8594; S: P:</text>
+            <circle class="led" cx="164" cy="106" r="2" fill="#3ddc84" stroke="none"/>
+          </svg>
+            <div class="project-num">03</div>
+          </div>
+          <div class="lab-body"><b>File Server (HYD-FILE-V-01)</b><span>Domain join, FSRM, shared folders, Share vs NTFS permission model, GPO-mapped S: / P: drives for users.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="26" y="22" width="148" height="80" rx="5" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <path d="M26 36 H174" stroke="rgba(214,184,64,.4)"/>
+            <circle cx="36" cy="29" r="2" fill="#3ddc84" stroke="none"/>
+            <circle cx="44" cy="29" r="2" fill="#d6b840" stroke="none"/>
+            <rect x="54" y="25" width="90" height="8" rx="4" fill="rgba(214,184,64,.12)" stroke="none"/>
+            <text x="99" y="31.5" text-anchor="middle" font-size="4.5" fill="#8a8aa8" font-family="monospace" stroke="none">https://rafeeqkhan.in</text>
+            <path d="M56 74 v-8 a10 10 0 0 1 20 0 v8" fill="none" stroke="rgba(214,184,64,.6)"/>
+            <rect x="50" y="74" width="32" height="20" rx="3" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <circle cx="66" cy="82" r="2.5" fill="#f0e2a0" stroke="none"/>
+            <path d="M66 84.5 v4" stroke="#f0e2a0"/>
+            <text x="128" y="66" text-anchor="middle" font-size="6" fill="#f0e2a0" font-family="monospace" stroke="none">IIS &#183; SSL</text>
+            <text x="128" y="82" text-anchor="middle" font-size="5" fill="#8a8aa8" stroke="none">HTTP &#8594; HTTPS</text>
+            <text x="128" y="96" text-anchor="middle" font-size="4.5" fill="#d6b840" stroke="none">ZeroSSL &#183; NAT</text>
+            <circle class="pulse" cx="166" cy="56" r="4" fill="#f0e2a0" stroke="none"/>
+          </svg>
+            <div class="project-num">04</div>
+          </div>
+          <div class="lab-body"><b>Web Server &#8212; IIS (HYD-WEBS-V-01)</b><span>Site &amp; bindings, DNS A records, NAT + public DNS publishing, ZeroSSL certificate, HTTP to HTTPS redirect.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="24" y="40" width="66" height="46" rx="4" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <path d="M24 44 L57 66 L90 44" fill="none" stroke="rgba(214,184,64,.6)"/>
+            <text x="57" y="102" text-anchor="middle" font-size="5" fill="#8a8aa8" font-family="monospace" stroke="none">Mailbox &#183; EAC</text>
+            <path class="flow" d="M94 62 H122" stroke="rgba(214,184,64,.5)" fill="none"/>
+            <path d="M116 57 L124 62 L116 67" fill="none" stroke="rgba(214,184,64,.5)"/>
+            <text x="109" y="52" text-anchor="middle" font-size="4.5" fill="#f0e2a0" stroke="none">SMTP</text>
+            <path class="floaty-svg" d="M146 66 a12 12 0 0 1 4 -23 a15 15 0 0 1 29 -3 a11 11 0 0 1 5 26 z" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <text x="166" y="56" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">OWA</text>
+            <text x="166" y="102" text-anchor="middle" font-size="5" fill="#8a8aa8" stroke="none">MX &#183; SPF &#183; SSL</text>
+            <circle class="led" cx="36" cy="30" r="1.8" fill="#3ddc84" stroke="none"/>
+            <circle class="led d1" cx="44" cy="30" r="1.8" fill="#d6b840" stroke="none"/>
+          </svg>
+            <div class="project-num">05</div>
+          </div>
+          <div class="lab-body"><b>Exchange Server 2025 SE (HYD-MAIL-V-01)</b><span>Prerequisites, mailbox role install &amp; health check, mailboxes via EAC, MX / SPF / Autodiscover, SSL-secured OWA &amp; SMTP.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="24" y="32" width="46" height="32" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <text x="47" y="46" text-anchor="middle" font-size="6" fill="#f0e2a0" font-family="monospace" stroke="none">NODE A</text>
+            <circle class="led" cx="38" cy="56" r="2" fill="#3ddc84" stroke="none"/>
+            <circle class="led d1" cx="47" cy="56" r="2" fill="#3ddc84" stroke="none"/>
+            <rect x="130" y="32" width="46" height="32" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <text x="153" y="46" text-anchor="middle" font-size="6" fill="#f0e2a0" font-family="monospace" stroke="none">NODE B</text>
+            <circle class="led d2" cx="144" cy="56" r="2" fill="#d6b840" stroke="none"/>
+            <circle class="led d3" cx="153" cy="56" r="2" fill="#3ddc84" stroke="none"/>
+            <path class="flow" d="M70 48 H130" stroke="rgba(214,184,64,.55)" stroke-width="1.4" fill="none"/>
+            <text x="100" y="41" text-anchor="middle" font-size="5" fill="#d6b840" stroke="none">Failover</text>
+            <rect x="64" y="86" width="72" height="24" rx="3" fill="rgba(214,184,64,.08)" stroke="rgba(214,184,64,.5)"/>
+            <text x="100" y="97" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">iSCSI &#183; CSV</text>
+            <text x="100" y="106" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">Quorum Witness</text>
+            <path d="M47 64 V86 H64 M153 64 V86 H136" stroke="rgba(214,184,64,.35)" fill="none"/>
+            <circle class="pulse" cx="100" cy="48" r="3.5" fill="#f0e2a0" stroke="none"/>
+          </svg>
+            <div class="project-num">06</div>
+          </div>
+          <div class="lab-body"><b>Two-Node Hyper-V Failover Cluster</b><span>iSCSI target &amp; LUNs, node domain join, Cluster Validation Wizard, file-share quorum witness, CSV, Live / Quick migration.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="22" y="48" width="38" height="42" rx="3" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <path d="M22 48 L41 34 L60 48" fill="none" stroke="rgba(214,184,64,.55)"/>
+            <rect x="30" y="58" width="8" height="8" fill="none" stroke="rgba(214,184,64,.4)"/>
+            <rect x="44" y="58" width="8" height="8" fill="none" stroke="rgba(214,184,64,.4)"/>
+            <text x="41" y="106" text-anchor="middle" font-size="5" fill="#8a8aa8" stroke="none">On-Prem RRAS</text>
+            <path class="flow" d="M62 68 H134" stroke="rgba(214,184,64,.6)" stroke-width="1.6" fill="none"/>
+            <path d="M62 64 V72 M134 64 V72" stroke="rgba(214,184,64,.6)"/>
+            <text x="98" y="60" text-anchor="middle" font-size="5" fill="#f0e2a0" stroke="none">S2S VPN &#183; IPsec</text>
+            <path class="floaty-svg" d="M150 70 a12 12 0 0 1 3 -23 a15 15 0 0 1 29 -2 a11 11 0 0 1 5 25 z" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <text x="168" y="64" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">Azure</text>
+            <text x="168" y="106" text-anchor="middle" font-size="5" fill="#8a8aa8" stroke="none">VNet Gateway</text>
+            <circle class="pulse" cx="98" cy="68" r="3" fill="#f0e2a0" stroke="none"/>
+          </svg>
+            <div class="project-num">07</div>
+          </div>
+          <div class="lab-body"><b>S2S VPN &#8212; On-Prem to Azure (HYD-VPNR-V-01)</b><span>RRAS role, VNet, VNet peering, Virtual Network Gateway, Local Gateway, shared-key S2S connection, cross-cloud validation.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="20" y="42" width="54" height="44" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <text x="47" y="60" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">On-Prem AD</text>
+            <text x="47" y="74" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">LAB.LOCAL</text>
+            <path class="floaty-svg" d="M146 74 a12 12 0 0 1 3 -23 a15 15 0 0 1 29 -2 a11 11 0 0 1 5 25 z" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <text x="165" y="66" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">Entra ID</text>
+            <path class="flow" d="M76 54 C100 44 122 44 142 54" stroke="rgba(214,184,64,.6)" fill="none"/>
+            <path d="M136 49 L144 55 L136 60" fill="none" stroke="rgba(214,184,64,.6)"/>
+            <path class="flow" d="M142 76 C122 88 100 88 76 76" stroke="rgba(61,220,132,.55)" fill="none"/>
+            <path d="M82 81 L74 75 L82 70" fill="none" stroke="rgba(61,220,132,.55)"/>
+            <text x="110" y="40" text-anchor="middle" font-size="4.5" fill="#f0e2a0" stroke="none">Password Hash Sync</text>
+            <text x="110" y="102" text-anchor="middle" font-size="4.5" fill="#3ddc84" stroke="none">SSO verified</text>
+            <circle class="pulse" cx="110" cy="66" r="3" fill="#f0e2a0" stroke="none"/>
+          </svg>
+            <div class="project-num">08</div>
+          </div>
+          <div class="lab-body"><b>Entra Connect Hybrid Identity</b><span>Express / Custom install, OU &amp; attribute filtering, Password Hash / Pass-through sync, Entra Connect Health monitoring.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="22" y="16" width="156" height="92" rx="5" fill="none" stroke="rgba(214,184,64,.45)" stroke-dasharray="5 4"/>
+            <text x="32" y="30" font-size="5" fill="#8a8aa8" font-family="monospace" stroke="none">Tenant Root MG</text>
+            <rect x="34" y="40" width="58" height="52" rx="4" fill="rgba(214,184,64,.08)" stroke="rgba(214,184,64,.55)"/>
+            <text x="63" y="56" text-anchor="middle" font-size="5" fill="#f0e2a0" font-family="monospace" stroke="none">Platform LZ</text>
+            <rect x="42" y="64" width="42" height="12" rx="2" fill="#111118" stroke="rgba(214,184,64,.4)"/>
+            <text x="63" y="73" text-anchor="middle" font-size="4" fill="#8a8aa8" stroke="none">Management</text>
+            <rect x="108" y="40" width="58" height="52" rx="4" fill="rgba(214,184,64,.08)" stroke="rgba(214,184,64,.55)"/>
+            <text x="137" y="56" text-anchor="middle" font-size="5" fill="#f0e2a0" font-family="monospace" stroke="none">Workload LZ</text>
+            <rect x="116" y="64" width="42" height="12" rx="2" fill="#111118" stroke="rgba(214,184,64,.4)"/>
+            <text x="137" y="73" text-anchor="middle" font-size="4" fill="#8a8aa8" stroke="none">Production</text>
+            <text x="100" y="104" text-anchor="middle" font-size="4.5" fill="#d6b840" stroke="none">Policy &#183; RBAC at MG scope</text>
+            <circle class="pulse" cx="100" cy="24" r="3.5" fill="#f0e2a0" stroke="none"/>
+          </svg>
+            <div class="project-num">09</div>
+          </div>
+          <div class="lab-body"><b>Management Groups &amp; Landing Zones</b><span>Tenant root group, workload vs platform landing zones, policy + RBAC assigned at MG scope for clean billing and compliance.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="20" y="44" width="46" height="36" rx="4" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <text x="43" y="59" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">Public LB</text>
+            <text x="43" y="72" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">Probe &#183; Rule</text>
+            <path class="flow" d="M66 54 L98 38 M66 70 L98 86" stroke="rgba(214,184,64,.5)" fill="none"/>
+            <rect x="98" y="24" width="54" height="28" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <text x="125" y="41" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">IIS VM 01</text>
+            <rect x="98" y="72" width="54" height="28" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <text x="125" y="89" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">IIS VM 02</text>
+            <circle class="led" cx="146" cy="32" r="2" fill="#3ddc84" stroke="none"/>
+            <circle class="led d1" cx="146" cy="80" r="2" fill="#3ddc84" stroke="none"/>
+            <text x="174" y="58" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">Failover</text>
+            <text x="174" y="70" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">test</text>
+            <circle class="pulse" cx="43" cy="62" r="3.5" fill="#f0e2a0" stroke="none"/>
+          </svg>
+            <div class="project-num">10</div>
+          </div>
+          <div class="lab-body"><b>High-Availability Web Tier</b><span>2x IIS Azure VMs, Standard Public Load Balancer, backend pool, HTTP/HTTPS rules, health probes, simulated VM-failure failover test.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="26" y="26" width="70" height="26" rx="4" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <text x="61" y="42" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">App Service</text>
+            <path d="M61 52 V68" stroke="rgba(214,184,64,.45)"/>
+            <rect x="28" y="68" width="66" height="26" rx="4" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <text x="61" y="84" text-anchor="middle" font-size="5" fill="#8a8aa8" font-family="monospace" stroke="none">Private Endpoint</text>
+            <rect x="122" y="42" width="58" height="42" rx="4" fill="rgba(214,184,64,.08)" stroke="rgba(214,184,64,.55)" stroke-dasharray="5 4"/>
+            <text x="151" y="60" text-anchor="middle" font-size="5" fill="#f0e2a0" font-family="monospace" stroke="none">VNet</text>
+            <text x="151" y="74" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">Private DNS</text>
+            <path d="M94 80 H122" stroke="rgba(214,184,64,.5)"/>
+            <text x="104" y="110" text-anchor="middle" font-size="4.5" fill="#d6b840" stroke="none">Public access OFF</text>
+            <circle class="led" cx="90" cy="34" r="2" fill="#3ddc84" stroke="none"/>
+          </svg>
+            <div class="project-num">11</div>
+          </div>
+          <div class="lab-body"><b>Azure Web App (PaaS)</b><span>App Service plan, Private Endpoint in PrivateEndpoint subnet, Private DNS validation, public access disabled, VNet outbound integration, TLS hostname.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="22" y="32" width="62" height="56" rx="5" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.6)"/>
+            <rect x="32" y="44" width="42" height="14" rx="2" fill="none" stroke="rgba(214,184,64,.45)"/>
+            <rect x="32" y="64" width="42" height="14" rx="2" fill="none" stroke="rgba(214,184,64,.45)"/>
+            <circle class="led" cx="70" cy="51" r="1.8" fill="#3ddc84" stroke="none"/>
+            <circle class="led d2" cx="70" cy="71" r="1.8" fill="#d6b840" stroke="none"/>
+            <text x="53" y="104" text-anchor="middle" font-size="5" fill="#8a8aa8" font-family="monospace" stroke="none">Recovery Vault</text>
+            <path class="flow" d="M88 60 H118" stroke="rgba(214,184,64,.5)" fill="none"/>
+            <path d="M112 55 L120 60 L112 65" fill="none" stroke="rgba(214,184,64,.5)"/>
+            <rect x="124" y="42" width="54" height="36" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <text x="151" y="58" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">Restore</text>
+            <text x="151" y="71" text-anchor="middle" font-size="4.5" fill="#3ddc84" stroke="none">new VM OK</text>
+            <text x="151" y="104" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">Daily &#183; Weekly</text>
+          </svg>
+            <div class="project-num">12</div>
+          </div>
+          <div class="lab-body"><b>Azure VM Backup &amp; Restore</b><span>Recovery Services Vault, storage redundancy, daily / weekly retention, on-demand backup, alerts, restore as new VM with IIS + login validation.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="66" y="14" width="68" height="24" rx="4" fill="rgba(214,184,64,.12)" stroke="rgba(214,184,64,.6)"/>
+            <text x="100" y="29" text-anchor="middle" font-size="5.5" fill="#f0e2a0" font-family="monospace" stroke="none">Host Pool</text>
+            <path d="M100 38 V50 M38 50 H162 M38 50 V62 M100 50 V62 M162 50 V62" stroke="rgba(214,184,64,.4)" fill="none"/>
+            <rect x="18" y="62" width="40" height="30" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <path d="M22 68 H54" stroke="rgba(214,184,64,.35)"/>
+            <text x="38" y="82" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">User 1</text>
+            <rect x="80" y="62" width="40" height="30" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <path d="M84 68 H116" stroke="rgba(214,184,64,.35)"/>
+            <text x="100" y="82" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">User 2</text>
+            <rect x="142" y="62" width="40" height="30" rx="3" fill="#111118" stroke="rgba(214,184,64,.5)"/>
+            <path d="M146 68 H178" stroke="rgba(214,184,64,.35)"/>
+            <text x="162" y="82" text-anchor="middle" font-size="4.5" fill="#8a8aa8" stroke="none">User 3</text>
+            <text x="100" y="110" text-anchor="middle" font-size="4.5" fill="#d6b840" stroke="none">Win 11 Multi-session &#183; M365 Apps</text>
+            <circle class="led" cx="126" cy="26" r="2" fill="#3ddc84" stroke="none"/>
+          </svg>
+            <div class="project-num">13</div>
+          </div>
+          <div class="lab-body"><b>Azure Virtual Desktop (AVD)</b><span>AVD VNet + DNS to AD, host pool, Windows 11 Enterprise multi-session + M365 Apps image, workspace, app group, RBAC, multi-user session test.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="20" y="52" width="48" height="30" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <text x="44" y="70" text-anchor="middle" font-size="5" fill="#f0e2a0" font-family="monospace" stroke="none">FSCL 01</text>
+            <rect x="132" y="52" width="48" height="30" rx="4" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <text x="156" y="70" text-anchor="middle" font-size="5" fill="#f0e2a0" font-family="monospace" stroke="none">FSCL 02</text>
+            <path class="flow" d="M68 67 H132" stroke="rgba(214,184,64,.55)" stroke-width="1.4" fill="none"/>
+            <rect x="70" y="92" width="60" height="22" rx="3" fill="rgba(214,184,64,.08)" stroke="rgba(214,184,64,.5)"/>
+            <text x="100" y="106" text-anchor="middle" font-size="5" fill="#f0e2a0" font-family="monospace" stroke="none">Shared Disk</text>
+            <path d="M44 82 V103 H70 M156 82 V103 H130" stroke="rgba(214,184,64,.35)" fill="none"/>
+            <path class="floaty-svg" d="M86 30 a10 10 0 0 1 3 -18 a12 12 0 0 1 23 -2 a9 9 0 0 1 4 20 z" fill="rgba(214,184,64,.1)" stroke="rgba(214,184,64,.55)"/>
+            <text x="100" y="26" text-anchor="middle" font-size="4.5" fill="#f0e2a0" font-family="monospace" stroke="none">Cloud Witness</text>
+            <path d="M100 34 V52" stroke="rgba(214,184,64,.4)"/>
+            <circle class="pulse" cx="100" cy="67" r="3.5" fill="#f0e2a0" stroke="none"/>
+          </svg>
+            <div class="project-num">14</div>
+          </div>
+          <div class="lab-body"><b>Azure File Server Failover Cluster</b><span>2 nodes (AZU-FSCL-V-01/02), Azure Shared Disk, cluster validation, Cloud Witness, Internal Load Balancer probe, clustered SMB share + failover test.</span></div>
+        </div>
+        <div class="lab-item">
+          <div class="card-media">
+            <svg viewBox="0 0 200 125" fill="none" stroke="#d6b840" stroke-width="1.2">
+            <rect x="24" y="22" width="152" height="72" rx="5" fill="#111118" stroke="rgba(214,184,64,.55)"/>
+            <path d="M24 36 H176" stroke="rgba(214,184,64,.35)"/>
+            <text x="32" y="32" font-size="4.5" fill="#d6b840" stroke="none">CPU &#183; Alerts</text>
+            <path d="M34 48 H166 M34 60 H166 M34 72 H166 M34 84 H166" stroke="rgba(214,184,64,.12)"/>
+            <path d="M36 86 L60 70 L84 76 L108 54 L132 62 L158 46" fill="none" stroke="#3ddc84" stroke-width="1.6"/>
+            <circle class="led" cx="60" cy="70" r="2" fill="#3ddc84" stroke="none"/>
+            <circle class="led d1" cx="108" cy="54" r="2" fill="#d6b840" stroke="none"/>
+            <circle class="pulse" cx="158" cy="46" r="3" fill="#f0e2a0" stroke="none"/>
+            <text x="100" y="112" text-anchor="middle" font-size="5" fill="#8a8aa8" font-family="monospace" stroke="none">WSUS &#183; Update Manager &#183; FSLogix</text>
+          </svg>
+            <div class="project-num">15</div>
+          </div>
+          <div class="lab-body"><b>Monitoring &amp; Next Steps</b><span>WSUS / Azure Update Manager, FSLogix profiles &amp; scaling plans, Entra Connect sync-rule troubleshooting, Azure SQL basics (in progress).</span></div>
+        </div>
       </div>
     </div>
 
