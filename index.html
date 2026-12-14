@@ -148,6 +148,29 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
 .skill-box b::before { content: '▸ '; color: var(--accent); }
 .skill-box span { color: var(--muted); font-size: .88rem; line-height: 1.6; }
 
+/* all labs list */
+.labs-all { margin-top: 3rem; }
+.labs-all-head { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+.labs-all-head::after { content: ''; display: block; width: 46px; height: 2px; background: linear-gradient(90deg, var(--accent), transparent); margin-top: .5rem; }
+.labs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: .8rem; }
+.lab-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .95rem 1.1rem; display: flex; gap: .9rem; transition: border-color .25s, transform .25s; }
+.lab-item:hover { border-color: rgba(var(--accent-rgb), .5); transform: translateY(-2px); }
+.lab-num { flex: 0 0 auto; font-size: .78rem; font-weight: 700; color: var(--accent2); background: rgba(var(--accent-rgb), .12); border: 1px solid rgba(var(--accent-rgb), .3); border-radius: 6px; padding: .15rem .5rem; height: fit-content; }
+.lab-body b { display: block; font-size: .92rem; font-weight: 600; color: var(--text); margin-bottom: .2rem; }
+.lab-body span { font-size: .82rem; color: var(--muted); line-height: 1.55; }
+
+/* certifications */
+#certifications { padding: 6rem 0; }
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+.cert-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.3rem 1.4rem; position: relative; overflow: hidden; transition: border-color .25s, transform .25s; }
+.cert-card:hover { border-color: rgba(var(--accent-rgb), .5); transform: translateY(-2px); }
+.cert-card::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: linear-gradient(180deg, var(--accent), transparent); }
+.cert-badge { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .22rem .6rem; border-radius: 999px; margin-bottom: .7rem; }
+.cert-badge.earned { color: #3ddc84; background: rgba(61,220,132,.1); border: 1px solid rgba(61,220,132,.4); }
+.cert-badge.planned { color: var(--muted); background: rgba(255,255,255,.04); border: 1px solid var(--border); }
+.cert-card b { display: block; font-size: .98rem; font-weight: 600; color: var(--text); margin-bottom: .3rem; line-height: 1.4; }
+.cert-card span { font-size: .84rem; color: var(--muted); line-height: 1.55; }
+
 /* contact */
 #contact { padding: 6rem 0 5rem; }
 .contact-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 3rem; text-align: center; position: relative; overflow: hidden; }
@@ -185,6 +208,7 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
   <ul class="nav-links">
     <li><a href="#experience" data-nav>Experience</a></li>
     <li><a href="#projects" data-nav>Projects</a></li>
+    <li><a href="#certifications" data-nav>Certifications</a></li>
     <li><a href="#skills" data-nav>Skills</a></li>
     <li><a href="#contact" data-nav>Contact</a></li>
   </ul>
@@ -466,6 +490,62 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
         <div class="project-open">View project</div>
       </a>
 
+    </div>
+
+    <div class="labs-all">
+      <div class="labs-all-head">All 15 Labs — On-Prem &gt; Hybrid &gt; Azure</div>
+      <div class="labs-grid">
+        <div class="lab-item"><div class="lab-num">01</div><div class="lab-body"><b>OS Installation &amp; Virtualization</b><span>Clean installs of Windows 11 &amp; Windows Server 2025 from ISO, BIOS/boot settings, Desktop Experience vs Core, Hyper-V role, virtual switches, VM creation, checkpoints.</span></div></div>
+        <div class="lab-item"><div class="lab-num">02</div><div class="lab-body"><b>Active Directory Domain Services</b><span>Forest / domain promotion, OUs, users, groups, GPO deployment (password policy, drive maps), DNS zones, forwarders, Sites &amp; Services replication.</span></div></div>
+        <div class="lab-item"><div class="lab-num">03</div><div class="lab-body"><b>File Server (HYD-FILE-V-01)</b><span>Domain join, FSRM, shared folders, Share vs NTFS permission model, GPO-mapped S: / P: drives for users.</span></div></div>
+        <div class="lab-item"><div class="lab-num">04</div><div class="lab-body"><b>Web Server — IIS (HYD-WEBS-V-01)</b><span>Site &amp; bindings, DNS A records, NAT + public DNS publishing, ZeroSSL certificate, HTTP to HTTPS redirect.</span></div></div>
+        <div class="lab-item"><div class="lab-num">05</div><div class="lab-body"><b>Exchange Server 2025 SE (HYD-MAIL-V-01)</b><span>Prerequisites, mailbox role install &amp; health check, mailboxes via EAC, MX / SPF / Autodiscover, SSL-secured OWA &amp; SMTP.</span></div></div>
+        <div class="lab-item"><div class="lab-num">06</div><div class="lab-body"><b>Two-Node Hyper-V Failover Cluster</b><span>iSCSI target &amp; LUNs, node domain join, Cluster Validation Wizard, file-share quorum witness, CSV, Live / Quick migration.</span></div></div>
+        <div class="lab-item"><div class="lab-num">07</div><div class="lab-body"><b>S2S VPN — On-Prem to Azure (HYD-VPNR-V-01)</b><span>RRAS role, VNet, VNet peering, Virtual Network Gateway, Local Gateway, shared-key S2S connection, cross-cloud validation.</span></div></div>
+        <div class="lab-item"><div class="lab-num">08</div><div class="lab-body"><b>Entra Connect Hybrid Identity</b><span>Express / Custom install, OU &amp; attribute filtering, Password Hash / Pass-through sync, Entra Connect Health monitoring.</span></div></div>
+        <div class="lab-item"><div class="lab-num">09</div><div class="lab-body"><b>Management Groups &amp; Landing Zones</b><span>Tenant root group, workload vs platform landing zones, policy + RBAC assigned at MG scope for clean billing and compliance.</span></div></div>
+        <div class="lab-item"><div class="lab-num">10</div><div class="lab-body"><b>High-Availability Web Tier</b><span>2x IIS Azure VMs, Standard Public Load Balancer, backend pool, HTTP/HTTPS rules, health probes, simulated VM-failure failover test.</span></div></div>
+        <div class="lab-item"><div class="lab-num">11</div><div class="lab-body"><b>Azure Web App (PaaS)</b><span>App Service plan, Private Endpoint in PrivateEndpoint subnet, Private DNS validation, public access disabled, VNet outbound integration, TLS hostname.</span></div></div>
+        <div class="lab-item"><div class="lab-num">12</div><div class="lab-body"><b>Azure VM Backup &amp; Restore</b><span>Recovery Services Vault, storage redundancy, daily / weekly retention, on-demand backup, alerts, restore as new VM with IIS + login validation.</span></div></div>
+        <div class="lab-item"><div class="lab-num">13</div><div class="lab-body"><b>Azure Virtual Desktop (AVD)</b><span>AVD VNet + DNS to AD, host pool, Windows 11 Enterprise multi-session + M365 Apps image, workspace, app group, RBAC, multi-user session test.</span></div></div>
+        <div class="lab-item"><div class="lab-num">14</div><div class="lab-body"><b>Azure File Server Failover Cluster</b><span>2 nodes (AZU-FSCL-V-01/02), Azure Shared Disk, cluster validation, Cloud Witness, Internal Load Balancer probe, clustered SMB share + failover test.</span></div></div>
+        <div class="lab-item"><div class="lab-num">15</div><div class="lab-body"><b>Monitoring &amp; Next Steps</b><span>WSUS / Azure Update Manager, FSLogix profiles &amp; scaling plans, Entra Connect sync-rule troubleshooting, Azure SQL basics (in progress).</span></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="certifications" class="reveal">
+  <div class="container">
+    <div class="section-label">Achievements</div>
+    <h2>Certifications</h2>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <span class="cert-badge earned">Earned</span>
+        <b>Microsoft Certified: Azure Administrator Associate (AZ-104)</b>
+        <span>Manage identities, storage, compute, networking and monitoring in Azure — core administrator certification.</span>
+      </div>
+      <div class="cert-card">
+        <span class="cert-badge earned">Earned</span>
+        <b>Microsoft 365 Certified (M365 Administrator)</b>
+        <span>Microsoft 365 services administration — users, devices, security and compliance fundamentals.</span>
+      </div>
+      <div class="cert-card">
+        <span class="cert-badge planned">Recommended</span>
+        <b>AZ-900 — Azure Fundamentals</b>
+        <span>Cloud concepts, core Azure services, pricing and SLA — foundation certification.</span>
+      </div>
+      <div class="cert-card">
+        <span class="cert-badge planned">Roadmap</span>
+        <b>AZ-305 — Azure Solutions Architect</b>
+        <span>Designing identity, governance, monitoring, data storage, business continuity and infrastructure solutions.</span>
+      </div>
+      <div class="cert-card">
+        <span class="cert-badge planned">Roadmap</span>
+        <b>SC-300 / MS-102 — Identity &amp; M365 Admin</b>
+        <span>Identity administration and Microsoft 365 expert-level administration path.</span>
+      </div>
     </div>
   </div>
 </section>
