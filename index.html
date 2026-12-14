@@ -195,7 +195,9 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
   .hero-inner { grid-template-columns: 1fr; }
   .hero-avatar { display: none; }
   .exp-item { grid-template-columns: 1fr; gap: .4rem; }
-  .projects-grid { grid-template-columns: 1fr; }
+  .labs-grid { grid-template-columns: 1fr; gap: 1.1rem; }
+  .lab-item { padding: 1.3rem; }
+  .card-media { margin: -1.3rem -1.3rem 1.2rem; }
   .contact-box { padding: 2rem 1.5rem; }
 }
 </style>
@@ -1132,7 +1134,7 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
   // scroll reveal + nav active
   const obs = new IntersectionObserver(es => {
     es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
-  }, { threshold: .12 });
+  }, { threshold: 0, rootMargin: '0px 0px -50px 0px' });
   document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
 
   const navObs = new IntersectionObserver(es => {
