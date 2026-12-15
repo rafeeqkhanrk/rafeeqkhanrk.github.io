@@ -329,14 +329,14 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
         <div class="exp-company">HomelabCenter — Hyderabad</div>
         <div class="exp-role">IT Infrastructure / Cloud Lab Administrator</div>
         <ul class="exp-bullets">
-          <li>Built a virtual datacenter on Hyper-V (Windows Server 2025): 10+ VMs, virtual switches, VHDX disks, checkpoints and per-role resource allocation.</li>
-          <li>Deployed AD DS domain controller (HYD-ADDC-V-01): new forest, OUs, users &amp; groups, GPOs, DNS records, forwarders and Sites &amp; Services.</li>
-          <li>Operated core server roles: File Server (Share vs NTFS, GPO-mapped drives), IIS with public DNS + SSL, Exchange 2025 SE (mailboxes, MX/SPF, OWA over HTTPS).</li>
-          <li>Configured a two-node Hyper-V failover cluster: iSCSI shared storage, Cluster Validation, file-share quorum witness, CSV, zero-downtime Live/Quick migration.</li>
-          <li>Established site-to-site VPN (RRAS to Azure VNet Gateway) and proved it with cross-cloud ping plus an additional Azure DC (AZU-ADDS-V-01).</li>
-          <li>Implemented Entra Connect hybrid identity: OU / attribute filtering, Password Hash Sync, synced-user verification and SSO testing.</li>
-          <li>Delivered Azure workloads: Landing Zones with policy &amp; RBAC, 2x IIS VMs behind a Public Load Balancer, Web App with Private Endpoint (public access disabled).</li>
-          <li>Protection &amp; end-user computing: Recovery Services Vault backup/restore, AVD host pool (multi-session Windows 11), Azure file server failover cluster with cloud witness.</li>
+          <li>Built a virtual datacenter on Hyper-V (Windows Server 2025): 10+ VMs, virtual switches, VHDX disks and checkpoints, with per-role resource allocation.</li>
+          <li>Promoted AD DS domain controller HYD-ADDC-V-01 (new forest): OUs, users &amp; groups, GPOs, DNS records, forwarders, Sites &amp; Services, repadmin replication checks and all 5 FSMO roles.</li>
+          <li>Operated core server roles daily: File Server HYD-FILE-V-01 (Share vs NTFS, FSRM, GPO-mapped drives, DFS), IIS HYD-WEBS-V-01 (public DNS + SSL) and Exchange Server 2025 SE HYD-MAIL-V-01 (mailboxes, MX/SPF, OWA, SMTP 25/587).</li>
+          <li>Configured a two-node Hyper-V failover cluster: iSCSI target &amp; LUNs, Validation Wizard, file-share quorum witness, CSV and zero-downtime Live Migration.</li>
+          <li>Established S2S IPsec VPN (RRAS to Azure VNet Gateway) with router NAT; validated cross-cloud ping, DNS, file sync and AVD login; deployed second Azure DC AZU-ADDC-V-01.</li>
+          <li>Implemented Entra Connect hybrid identity (HYD-ECSY-V-01): OU / attribute filtering, Password Hash Sync, SSO testing, ADFS and Connect Health monitoring.</li>
+          <li>Delivered Azure Landing Zones (Hub-and-Spoke, 1 Hub + 6 Spokes) with Policy &amp; RBAC at Management Group scope; HA web tier (2&#215; IIS + Public Load Balancer) with tested failover and PaaS Web App with Private Endpoint.</li>
+          <li>Built AVD host pool AZU-AVDM-HP-01 (pooled, Windows 11 multi-session) with workspace, RBAC, NAT Gateway and SSO session test; 2-node Azure file cluster (Shared Disk, Cloud Witness) with on-prem sync, plus Recovery Services Vault backup &amp; restore validation.</li>
         </ul>
       </div>
     </div>
@@ -917,6 +917,7 @@ footer { border-top: 1px solid var(--border); padding: 1.5rem 2rem; display: fle
     <div class="skills-grid">
       <div class="skill-box"><b>Cloud (Azure)</b><span>Management Groups, Landing Zones, Azure Policy &amp; RBAC, Virtual Machines, VNets &amp; Peering, VNet Gateway, Public Load Balancer, App Service + Private Endpoint, Recovery Services Vault, Azure Virtual Desktop, NAT Gateway, Azure Bastion, Azure File Sync, Azure Migrate, Azure Update Manager, Cloud Witness, Azure Shared Disk, Private DNS Zones</span></div>
       <div class="skill-box"><b>Identity &amp; Hybrid</b><span>Microsoft Entra ID, Entra Connect Sync, Password Hash Sync, Pass-through Authentication, SSO, ADFS, RBAC &amp; role assignments, Entra Admin Center</span></div>
+      <div class="skill-box"><b>Microsoft 365</b><span>Microsoft 365 Admin Center (users, bulk CSV, licenses), Admin roles &amp; RBAC, MFA &amp; SSPR, sign-in logs, Exchange Online (MX/SPF/DKIM, mail flow), Groups &amp; shared mailboxes, Teams, SharePoint Online, OneDrive, Intune (enrollment &amp; compliance), Service Health &amp; audit logs</span></div>
       <div class="skill-box"><b>Server Roles &amp; HA</b><span>Hyper-V, AD DS, DNS, GPO, File Server + FSRM, DFS, IIS, Exchange Server 2025 SE, WSUS, Failover Clustering, iSCSI Target, CSV, Live Migration, RRAS</span></div>
       <div class="skill-box"><b>Networking</b><span>S2S VPN (IPsec/IKEv2), Hub-and-Spoke, VNet Peering, NAT, TCP/IP, CIDR / VLANs, DHCP, DNS records (A, AAAA, CNAME, MX, TXT/SPF, NS, PTR, SRV, CAA), inter-VLAN routing, CGNAT</span></div>
       <div class="skill-box"><b>Automation &amp; IaC</b><span>Terraform (init &#8594; plan &#8594; apply), ARM Templates, VS Code, PowerShell, Azure CLI, Azure Portal, Server Manager, repadmin, ACME/WACS certificates</span></div>
