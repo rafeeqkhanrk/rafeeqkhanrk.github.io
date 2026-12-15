@@ -1,30 +1,24 @@
-%PDF-1.4
+%PDF-1.3
 %‚„œ”
 1 0 obj
 <<
-/Producer (pypdf)
-/Title (Rafeeq Khan \055 Resume)
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 2 0 obj
 <<
 /Type /Pages
 /Count 2
-/Kids [ 4 0 R 12 0 R ]
+/Kids [ 3 0 R 11 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
->>
-endobj
-4 0 obj
-<<
-/Contents 5 0 R
+/Contents 4 0 R
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Resources <<
-/Font 6 0 R
+/Font 5 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -53,7 +47,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-5 0 obj
+4 0 obj
 <<
 /Length 42619
 >>
@@ -513,16 +507,16 @@ Q
 
 endstream
 endobj
-6 0 obj
+5 0 obj
 <<
-/F1 7 0 R
-/F2 8 0 R
-/F3 9 0 R
-/F4 10 0 R
-/F5 11 0 R
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
+/F4 9 0 R
+/F5 10 0 R
 >>
 endobj
-7 0 obj
+6 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -531,7 +525,7 @@ endobj
 /Type /Font
 >>
 endobj
-8 0 obj
+7 0 obj
 <<
 /BaseFont /Times-Bold
 /Encoding /WinAnsiEncoding
@@ -540,7 +534,7 @@ endobj
 /Type /Font
 >>
 endobj
-9 0 obj
+8 0 obj
 <<
 /BaseFont /Times-Roman
 /Encoding /WinAnsiEncoding
@@ -549,7 +543,7 @@ endobj
 /Type /Font
 >>
 endobj
-10 0 obj
+9 0 obj
 <<
 /BaseFont /Symbol
 /Name /F4
@@ -557,7 +551,7 @@ endobj
 /Type /Font
 >>
 endobj
-11 0 obj
+10 0 obj
 <<
 /BaseFont /Times-Italic
 /Encoding /WinAnsiEncoding
@@ -566,12 +560,12 @@ endobj
 /Type /Font
 >>
 endobj
-12 0 obj
+11 0 obj
 <<
-/Contents 13 0 R
+/Contents 12 0 R
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Resources <<
-/Font 14 0 R
+/Font 13 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -581,23 +575,237 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-13 0 obj
+12 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 4375
+/Length 9546
 >>
 stream
-Gau0FgNM;l&q/)-eC,sh"pnRtLn?A/RhIIa_Tp@V^Bc*$NJ5<5KKYp15J+KQDW-b"R?\NH!8UpdQX+s)XHSB'\p0c!M6<c+\C!l,BY#>B;D"=IW&O[Nl@s18>GR^VmCEM$Q=JT/A^?t]10^bGNbb],gN(EeD7)g0Xr<OY[.qZh[Fs"#<g-M#&8S:qGLkJ"[E32Y92f[_CqQ!JF]UA'HlSbnOm;/-A(]mH=2Q2N`O]QsgmuEo#)Qj.V$qa&04egd9At<4]YES!<\76f2-j*sd_=u=Iee<A^AgmU5A9nSEeW/f^`i%eqp\BcQ>0A\[JsFJTV#m7c*K6&(Bp4$S(b\68tru>r$'C/NmP^.PM8m59CJ.$Ce\b`S_Is@\-)Hsb&:@*1oVeFd]iF,_[OS:lWs:pWEPR(A,eP7K2VJUa+f(lWYX8+3LVJe110$nh4'R9iNCg&Ul6X\2Yc4Q.]PYrN[$I=[mf2WeQ'4mCN/>rl'sS4/hY"<>3tTt]oM*(I!U^V@dV2Mpk:pCP9S4!:$D"T'kYT54k7888W^[LjFu8+4u5%5IersGk5@u7_n<]dT>*n8r$B9CO*BDe.>[QHSGXWT]K(IIV,:.O=-ZQ<@@jL,%*`hfkLqCYQY@$9eF$5dUMbk*G<%`Wdqa0BFd7-ZgJK",9eS`e>c\-.POP+YBbojMdq=7m0/S!*4mP5SnB^KHK\,Y*=%B2j5,Seg&4^fVLi?p6V_m(fA$YiFXke6>&S5Yrk3>]LJ&.bji&2TC-H"^S>Z90XXm'.#mKh53fpd&m6^iu78+?gI!A3L^MSgp:8)8RA+7r=>fmE7ol!$pWdi1:<`g[BjGEo#>>2d[JMr$E(\i8Kpk;r;5hOZ5t9ui7__r7<HHIq#q6W`Rk,/rN9T?6[/LbM?!pZMIn:S,J[oH^Var)U^YIrOt/-/::Ls('$&^G`ap9q=c2g3)t@e+%l:(j<f?SYsfs'>\]gpNRnGk'rj)Ei#M0W1)kf,j;&G,'jGo,,(u\:R*17_G+SpE8Qmc2NQHMWr<Ap?H;A1iFgJF!I,VIgiG4IE>6Iqq%iqjB0i((a;uWD8arp+R]Vo]CIsoRgE#aF_m8a7^VVO%J0@Jr/OLF!3<7m]RFq/E%h8+E;Z<j`<)(&;]<-uTm,`q^`62NG7*kA$5L./,4c\un0p>2`UEV#;NumcK[9F@$]DkaE:R8.$:[d&e.sdD>jI/Kgb*@7BXohira`@b\lrM7nP54hnCd3(l:7n<BM?4o$qLMp[7u@A0LED/lp?rN)i:<u0m?T7Ap]'.@BMXqn?Z&[<jXLb,glG:m$+`/@SWe#!d*'H\MZSb;Hl*S`[+`o:mrc;#NaJ@3fBApe(I]+a&0U[/_B^<[p@J2FblYKJo,$s/%3U0[U&n&C^Mj`#5b*@ub-nq/NtM+tRRCO,=E*-ANWhQFS(qg?JATJ9h@3s/,\)MOU]IV#]BT&('b0'WX_/!t;S6$+)V/m2h>dU98\C0eR6FAsc6#<2a`Y3_IR-=c!>XSodOiUL7JT&OL&2"G[Rk)'mb7:ScDZOq02FIca[DUbkJ0r)M>W"U&*V`.rF?s]eZg)0/Djj'B\j#hn'O)\em>INo?`XsHcW!J0Tks81&kj;B'?g7R6Sd>\Fs:X]V&8n`[@eaYrbqQ`htjFeqJWk&34$ojZ5"<,mRTUI4I6#j'VBmk[.W6YKhr(@@?U68moDh2bgd7Pg$8b9>ohIAgOQ9A@I[m-(qC,1DPHHW!eK=Q6C5:S*V8_6#!'pZ>_8NYYH^MU^?N#+oW%D5+3]V++;pU5G;]gr"Zc^-8Q*Ao(0;(?l+EtDeeh3,KQ'cRI2PXl:^oQ\hYpt18YFVL]_bXd;V539m^.a:IbBNFf+"U1FsZPFn%#\3m1MRJ^P6fNUE)%Uc7Xe4g_6d)`4MXjInAXR.SZFg2*e7Z%U`Md!98T-V`DS7Ds27/sDS1E;#Lh5VDt6nVo2ke1?s9k_QNX<:!"DMlid7XsTrFW&)V8PU'UX;K1$3TE\oS27(sMD5Xg8qK^7)C;7fJOf61``\,@r8T5VVUlBP1fW-**V')R028LWGE#rKYIb)eUpIP)]9K/pN@a8B-9:BnQ\Ni#(b>R`fiBo6O145O+kYCGQphhQ,r<XBcJMNuG//TF9`fUg-%pA#&a9A'7n!%1mA;c$ceccS#r3D@FY?Np[o_Ah&lcj0dqV;I^#l/hoEOUn,YtD?Sjk`'iWT`/9+uE=Hf([3El'@Hj6W1R-@46]0OJ*1_;#[7Fl&JF$GM^GR3AUBu$?Okg9Ldn&Ah%F.h-p>tO4nDGqkO%pa(d3V4<Ie8A[Y:U\/<p)=Wq`]QiOH)iFd&Pq2qm&RB04TbQbe3]nXa?lP'O8pKi#\&B5mn/;b"DcOg];&UuWAa0-J%/ei9*kW-KR.N>l=o'cXs=!\$n\_`]A":+WWR/=$Bk'db/#"di7V"-k3gg'Q?NN,&Z>gmiVYjIC9*NeF*ejV5fK\$-:CZ<RaU\QVl9=IN1c5$fMoMiG^e!V<0M8N<uTo<&=R(r(,MAT[(7u'$?fe>A*"lY'f,,8cf0@8oOZTRYal$^Q3D`fHP2+L2g?'$$#palj1c[2g/m?GQrcSbCH%sY6-lEMs."p`H&3;.!a"GW]>$d.f<>XaQAYfJiO-XE%7/Npub"/%7o'Q,u0'bJRB^AG<&A@U=fFHj^@&oJBF!-eKRIU5L$^S<@>oUW9FU3B&TcsJPOF3]cU2c[KO.$7cg!IS-AJgnf97S27o5#N`KGqWCAW<U%)GR-4^^5VR!NAf`H?*>)7O1;Z0=f%iYVLb<.CfA3$,hd#VJ4LB2T3(S5e5(rZmN.$jK.oTKa$L&frgcC.782],BN[,28-4MWV*J*I@NMmBKMMZ)5l3<5@T/t[$/Sso,!#*aUNNll-%&d]]`[;!n(mqc4m@0ihsK5qqpXH\_TqBE*iuOEM#X&0=E?*;C"7?#9fF_[E*j,7Lh5e4&H4$qQa^Y4d/@:qW\b>^5UfT"dWmPMC%T16h@(HZlj$?4]BJ&B!i`[:`Mm>(k>G0mH3=ghJ_P1$1pT@W`Z[r3%Ug*Ja=*Bb>/md#3#cV-AY-i;*sa`geYG^+_<@Rc$JdjM6Pf?lhaWg5,3m)9_t5L\2O_X*)7a>/WoLJQ+!B*3F6CrCPRH#i,hP5B.MZ1$EdHc]iH5pSE3EXDW)SSdIQ9cp$^Jh_(=JU@=l@0q"Df^KaYD-9=c@uudk#m'%d$]eC:5\BOR2h2>j",aF?4=/Masg!SV7e[YG=6iEQ-_G?NrJ^[Ndfol?9=$lI^MJgaL/)IL>YdNK'fPJ@%s]+G!WE>i`K#THSZ9ncrPA3@Et(L[$fiWB<\5-d+%6a61n^896!R[]2s+**6o^<`S*P=AjFcT0iT#97t[ieaPp9=9SDV]C5F5`cN?$=8j.ji6S-b#t0L/&`\8ua%Df=+(DRV-1F\,df<<^!EY!D`>FikQB],_h<^t8]tp7B>Y<^$n&0n)#NuDmbf/af"F8tHGm^V8CVC.5+)/\V1+]oY=U/p"+KjpFkYh`BqePsM`s!"hiA4D%);1L%11r,`[pML@Sg<8Z$ma\O1hki6+AR5hJ'dZ?GC%&edC:Pm^tG];mTRZoZ.i7;LB=Vr3L=l=OLQSi4I/<S3hrq?5!H^6S(Q6$h2=Z].!\\OXCn`IZod(:KglpSZb45(VB5PVGUJ8lqiOetgTYg%G*WrQ_h[V0T:^!5Lg(uD@;sN3#V5EQB1!)NVQ<j6GloM]\X@83VBL7YQ0frr90AD;!(GYQdX`D:c\>-)D4F4o.ZT8;e=/&A^)4jo[PnddMDI7-:]*2;O+_V!W(V>eDZ.3;/E/'J\.&b*%kE*0;18s8UjUAd]Nf<SG<]'<l8B[#&bMo#Q=8elC?DO$II62aV3O-H?d"lS7F!_NbC!:[ZI,6PWt#+BTnok,FZtZtpO0(34n/7W]ZoFMS.U)=j"NgG3"t!@eep^A"JYB=0LX`=:Qk)eW:j["<`V&W]D$)f8E38\oWWD&/*Qh@!SVWI_n+VQL;&_O0%tG.Ph?VW@k()=7Lifm`a2dP6E;=dlrkgZkV'cqFpDZ8gmg_Hj_69;E,d0SbA+%E.-jl^0_mB,4:JaeVnm[3T>@]=;:%m<5Udt:-sL^>B`G7!RRKqFq\^OcAK&hkjRin7J,2h)+<c<nN]=l'k=f7sn)J>YRGic_5]"c%*tHn`%taPIMObXd[5N)6OX5qVQWjZemG3QC`IX(cTDJM;c%u0c*^(LL:>a`7o7Wc_!`?T'JV>i4BY%TY?A=lHZtgEViDIK@?i!@TdmM!uMfQWPmlgfGcHJN!_d.].K+B'n[WX.f\3g^#p#YTd%p9IJGS2XG/5-n^hpZ_,g1Q@8h]a*MXB-kNHABS-"68Uo^B*!Q@86~>
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.121569 .305882 .47451 rg
+n 39.7 785.1898 515.9 31.2 re f*
+.690196 .227451 .227451 rg
+n 39.7 759.6898 340.5 25.5 re f*
+.180392 .458824 .713725 rg
+n 380.2 759.6898 175.4 25.5 re f*
+1 1 1 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 48.2 793.6898 Tm (RAFEEQKHAN) Tj T* ET
+BT /F2 12.5 Tf 15 TL ET
+BT 1 0 0 1 48.2 769.2898 Tm (Azure & Microsoft 365 Administrator) Tj T* ET
+0 0 0 RG
+.8 w
+n 39.7 50.9898 515.9 697.4 re S
+0 0 0 rg
+BT /F3 9 Tf 10.8 TL ET
+BT 1 0 0 1 277.2285 26.4898 Tm (Page 2 of 2) Tj T* ET
+q
+1 0 0 1 50 708.2898 cm
+q
+BT 1 0 0 1 4 24.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 24.2 Tm 1.59505 Tw 11.2 TL /F3 9.4 Tf 0 0 0 rg (Built a virtual datacenter on Hyper-V \(Windows Server 2025\): 10+ VMs, virtual switches, VHDX disks and checkpoints;) Tj T* 0 Tw 1.092047 Tw (promoted AD DS DC ) Tj /F2 9.4 Tf (HYD-ADDC-V-01) Tj /F3 9.4 Tf ( \(new forest\) with OUs, users, GPOs, DNS, repadmin replication checks and all 5) Tj T* 0 Tw (FSMO roles.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 672.4898 cm
+q
+BT 1 0 0 1 4 24.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 24.2 Tm 3.08068 Tw 11.2 TL /F3 9.4 Tf 0 0 0 rg (Operated core roles daily \227 File Server ) Tj /F2 9.4 Tf (HYD-FILE-V-01) Tj /F3 9.4 Tf ( \(Share vs NTFS, FSRM, GPO-mapped drives, DFS\), IIS) Tj T* 0 Tw .0114 Tw /F2 9.4 Tf (HYD-WEBS-V-01) Tj /F3 9.4 Tf ( \(public DNS + SSL\) and Exchange Server 2025 SE ) Tj /F2 9.4 Tf (HYD-MAIL-V-01) Tj /F3 9.4 Tf ( \(mailboxes, MX/SPF, OWA, SMTP) Tj T* 0 Tw (25/587\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 647.8898 cm
+q
+BT 1 0 0 1 4 13 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 13 Tm -0.0476 Tw 11.2 TL /F3 9.4 Tf 0 0 0 rg (Configured a two-node Hyper-V failover cluster: iSCSI target & LUNs, Validation Wizard, file-share quorum witness, CSV and) Tj T* 0 Tw (zero-downtime Live Migration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 623.2898 cm
+q
+BT 1 0 0 1 4 13 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 13 Tm .319589 Tw 11.2 TL /F3 9.4 Tf 0 0 0 rg (Established S2S IPsec VPN \(RRAS to Azure VNet Gateway\) with router NAT; validated cross-cloud ping, DNS, file sync and) Tj T* 0 Tw (AVD login; deployed second Azure DC ) Tj /F2 9.4 Tf (AZU-ADDC-V-01) Tj /F3 9.4 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 598.6898 cm
+q
+BT 1 0 0 1 4 13 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 13 Tm 1.54315 Tw 11.2 TL /F3 9.4 Tf 0 0 0 rg (Implemented Entra Connect hybrid identity \() Tj /F2 9.4 Tf (HYD-ECSY-V-01) Tj /F3 9.4 Tf (\): OU/attribute filtering, Password Hash Sync, SSO testing,) Tj T* 0 Tw (ADFS and Connect Health monitoring.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 574.0898 cm
+q
+BT 1 0 0 1 4 13 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 13 Tm 1.470259 Tw 11.2 TL /F3 9.4 Tf 0 0 0 rg (Delivered Azure Landing Zones \(Hub-and-Spoke, 1 Hub + 6 Spokes\) with Policy & RBAC at Management Group scope;) Tj T* 0 Tw (deployed a HA web tier \(2\327 IIS + Public Load Balancer\) with tested failover and a PaaS Web App with Private Endpoint.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 538.2898 cm
+q
+BT 1 0 0 1 4 24.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 24.2 Tm 1.211243 Tw 11.2 TL /F3 9.4 Tf 0 0 0 rg (Built AVD host pool ) Tj /F2 9.4 Tf (AZU-AVDM-HP-01) Tj /F3 9.4 Tf ( \(pooled, Win11 multi-session\) with workspace, RBAC, NAT Gateway and SSO) Tj T* 0 Tw .638667 Tw (session test; built a 2-node Azure file cluster \(Shared Disk, Cloud Witness\) with on-prem sync, plus Recovery Services Vault) Tj T* 0 Tw (backup and restore validation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 531.0898 cm
+Q
+q
+1 0 0 1 50 512.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 11.2 Tf 13 TL (COMPLETED PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 498.4898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.9 Tf 10.6 TL (ON-PREMISES INFRASTRUCTURE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 466.7898 cm
+q
+BT 1 0 0 1 0 21.6 Tm 1.461837 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Windows Server & Hyper-V:) Tj /F3 8.7 Tf ( Windows Server 2025/Hyper-V VMs, switches, disks and checkpoints; AD DS, OUs/users, DNS, GPO,) Tj T* 0 Tw -0.103665 Tw (replication and FSMO roles. File Server \(SMB/NTFS, FSRM, mapped drives, DFS\), IIS/SSL/ACME, and Exchange Server SE \(OWA, receive) Tj T* 0 Tw (connectors, SMTP troubleshooting\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 444.5898 cm
+q
+BT 1 0 0 1 0 11.5 Tm 1.082179 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Failover & office networking:) Tj /F3 8.7 Tf ( Two-node Hyper-V cluster \(iSCSI, validation, quorum, CSV, Live/Quick Migration\); IPv4/CIDR, RRAS,) Tj T* 0 Tw (router NAT/port forwarding, public/private IP, CGNAT and three workstation domain/RDP checks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 430.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.9 Tf 10.6 TL (MICROSOFT 365 ADMINISTRATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 409.3898 cm
+q
+BT 1 0 0 1 0 11.5 Tm .939342 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Users, licenses & groups:) Tj /F3 8.7 Tf ( Microsoft 365 Admin Center: created, edited and deleted users \(single and bulk CSV\), assigned licenses, reset) Tj T* 0 Tw (passwords, managed Microsoft 365 / security / distribution groups and shared mailboxes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 387.1898 cm
+q
+BT 1 0 0 1 0 11.5 Tm .709744 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Roles & security basics:) Tj /F3 8.7 Tf ( Admin roles and RBAC \(Global, User, Helpdesk and Exchange admin\), MFA with security defaults, self-service) Tj T* 0 Tw (password reset \(SSPR\) and sign-in log review.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 364.9898 cm
+q
+BT 1 0 0 1 0 11.5 Tm .761944 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Domain, mail & collaboration:) Tj /F3 8.7 Tf ( Added and verified a custom domain with DNS records \(MX, SPF, DKIM\); Exchange Online mailboxes,) Tj T* 0 Tw (aliases and mail-flow rules; Teams, SharePoint Online sites with permissions and OneDrive basics.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 342.7898 cm
+q
+BT 1 0 0 1 0 11.5 Tm 1.689559 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Monitoring & support:) Tj /F3 8.7 Tf ( Service Health, Message Center and audit log checks; basic Intune device enrollment and compliance policy;) Tj T* 0 Tw (user-ticket troubleshooting \(licensing, mailbox and login issues\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 329.1898 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.6 TL /F2 8.9 Tf 0 0 0 rg (HYBRID IDENTITY & CONNECTIVITY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 307.5898 cm
+q
+BT 1 0 0 1 0 11.5 Tm .883013 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Entra Connect / ADFS:) Tj /F3 8.7 Tf ( OU/attribute filtering, Password Hash Sync, ADFS/SSO and Connect Health. Office-to-Azure IPsec/IKEv2 VPN) Tj T* 0 Tw (with RRAS, hub peering and gateway transit; work log records ping, DNS, file-sync and AVD-login checks passed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 293.9898 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.6 TL /F2 8.9 Tf 0 0 0 rg (AZURE CLOUD - HUB, NETWORK & COMPUTE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 262.2898 cm
+q
+BT 1 0 0 1 0 21.6 Tm .779537 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Hub + six spokes:) Tj /F3 8.7 Tf ( VPN Gateway, peering/gateway transit, App, Database, Identity, AVD and PaaS VNets. Includes dual IIS VMs behind) Tj T* 0 Tw 3.394325 Tw (Public Load Balancer \(HTTP/HTTPS probes, DNS, failover\); private SQL VM and second DC; pooled AVD host pool/session) Tj T* 0 Tw (host/workspace/app group with RBAC, SSO, DNS/domain-join fixes, NAT Gateway and no session-host public IP.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 229.9898 cm
+q
+BT 1 0 0 1 0 21.6 Tm 1.047806 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Web and private access:) Tj /F3 8.7 Tf ( Public Web App deployment with custom domain/TLS and availability checks; internal-only App Service with) Tj T* 0 Tw .309329 Tw (VNet integration, Private Endpoint/Private DNS and public access disabled. PaaS guide also documents planned endpoints for SQL, Storage,) Tj T* 0 Tw (Key Vault, Registry and Functions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 216.3898 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.6 TL /F2 8.9 Tf 0 0 0 rg (AZURE STORAGE, RESILIENCE & OPERATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 184.6898 cm
+q
+BT 1 0 0 1 0 21.6 Tm -0.081472 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (File services:) Tj /F3 8.7 Tf ( Shared-disk Azure file cluster \(Cloud Witness, Internal Load Balancer probe, SMB\); Completed Labs log reports failover tested,) Tj T* 0 Tw .752518 Tw (while a separate handover checklist lists follow-up. Azure File Sync endpoints/sync checks; Recovery Services Vault web-VM backup and) Tj T* 0 Tw (restore validation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 152.3898 cm
+q
+BT 1 0 0 1 0 21.6 Tm 2.616985 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Governance and operations:) Tj /F3 8.7 Tf ( Landing Zone HLD, Management Groups, Policy/RBAC, Update Manager, Azure DNS/private DNS,) Tj T* 0 Tw 1.867273 Tw (Storage/Blob; Azure Bastion private-VM access guide; Terraform/ARM VM and hub-spoke practice \(one VM deployment blocked by) Tj T* 0 Tw (regional vCPU quota\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 138.7898 cm
+q
+BT 1 0 0 1 0 1.7 Tm 10.6 TL /F2 8.9 Tf 0 0 0 rg (MIGRATION & EXAM PRACTICE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 117.1898 cm
+q
+BT 1 0 0 1 0 11.5 Tm .684246 Tw 10.1 TL /F2 8.7 Tf 0 0 0 rg (Maaden IIS Hyper-V-to-Azure:) Tj /F3 8.7 Tf ( Azure Migrate discovery, assessment, sizing, replication troubleshooting and isolated test-migration steps) Tj T* 0 Tw (documented; production cutover not confirmed. AZ-104 600+ question bank: exam preparation in progress, not a deployed project.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 111.1898 cm
+Q
+q
+1 0 0 1 50 98.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 10.6 Tf 12.5 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 85.4898 cm
+q
+BT 1 0 0 1 4 1.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 1.8 Tm /F3 9.4 Tf 11.2 TL (Bachelor of Commerce \(B.Com\), Osmania University, Hyderabad.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 50 81.2898 cm
+Q
+q
+1 0 0 1 50 69.7898 cm
+q
+0 0 0 rg
+Q
+Q
+ 
+
 endstream
 endobj
-14 0 obj
+13 0 obj
 <<
-/F1 15 0 R
-/F2 16 0 R
-/F3 17 0 R
+/F1 14 0 R
+/F2 15 0 R
+/F3 16 0 R
 >>
 endobj
-15 0 obj
+14 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -606,7 +814,7 @@ endobj
 /Type /Font
 >>
 endobj
-16 0 obj
+15 0 obj
 <<
 /BaseFont /Times-Bold
 /Encoding /WinAnsiEncoding
@@ -615,7 +823,7 @@ endobj
 /Type /Font
 >>
 endobj
-17 0 obj
+16 0 obj
 <<
 /BaseFont /Times-Roman
 /Encoding /WinAnsiEncoding
@@ -624,32 +832,38 @@ endobj
 /Type /Font
 >>
 endobj
+17 0 obj
+<<
+/Producer (pypdf)
+/Title (Rafeeq Khan \055 Resume)
+>>
+endobj
 xref
 0 18
 0000000000 65535 f 
 0000000015 00000 n 
-0000000087 00000 n 
-0000000153 00000 n 
-0000000202 00000 n 
-0000000750 00000 n 
+0000000064 00000 n 
+0000000130 00000 n 
+0000000678 00000 n 
+0000043350 00000 n 
 0000043422 00000 n 
-0000043495 00000 n 
-0000043602 00000 n 
-0000043710 00000 n 
-0000043819 00000 n 
-0000043897 00000 n 
-0000044008 00000 n 
-0000044210 00000 n 
-0000048678 00000 n 
-0000048733 00000 n 
-0000048841 00000 n 
-0000048950 00000 n 
+0000043529 00000 n 
+0000043637 00000 n 
+0000043746 00000 n 
+0000043823 00000 n 
+0000043934 00000 n 
+0000044136 00000 n 
+0000053735 00000 n 
+0000053790 00000 n 
+0000053898 00000 n 
+0000054007 00000 n 
+0000054117 00000 n 
 trailer
 <<
 /Size 18
-/Root 3 0 R
-/Info 1 0 R
+/Root 1 0 R
+/Info 17 0 R
 >>
 startxref
-49060
+54190
 %%EOF
